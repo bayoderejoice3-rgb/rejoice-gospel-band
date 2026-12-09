@@ -119,3 +119,20 @@ body{perspective:1200px;background-image:radial-gradient(ellipse at 15% 12%,rgba
 .hero-video-wrap .hero-video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#050505;border:1px solid rgba(255,255,255,.12);box-shadow:var(--depth-shadow,0 28px 45px rgba(0,0,0,.45));transform:rotateY(-5deg) rotateX(2deg) translateZ(18px);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .hero-video-wrap:hover .hero-video{transform:rotateY(0) rotateX(0) translateZ(32px)}
 @media(max-width:900px){.hero-video-wrap .hero-video{transform:none}.hero-video-wrap:hover .hero-video{transform:translateY(-3px)}}
+
+
+/* Dedicated founder profile — black and gold */
+.founder-section{background:linear-gradient(145deg,#080808,#100d06 58%,#080808)}
+.founder-profile{display:grid;grid-template-columns:1.4fr .6fr;gap:35px;align-items:stretch}
+.founder-copy{padding:38px;background:var(--panel);border:1px solid var(--line);box-shadow:inset 0 1px rgba(255,255,255,.035),0 22px 48px rgba(0,0,0,.25)}
+.founder-copy h3{font:700 clamp(30px,4vw,48px)/1.12 var(--serif);margin:8px 0 14px;color:var(--white)}
+.founder-copy>p:not(.eyebrow){color:var(--muted);max-width:760px}
+.founder-roles{color:var(--gold2)!important;font-size:13px;letter-spacing:.4px}
+.founder-roles span{padding:0 5px;color:var(--gold)}
+.founder-link{margin-top:12px}
+.founder-note{padding:32px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--gold);background:radial-gradient(circle at 80% 15%,rgba(230,184,63,.15),transparent 55%),#0b0a07}
+.founder-note>span{font-size:10px;letter-spacing:2.5px;color:var(--gold);font-weight:700}
+.founder-note p{font:600 28px/1.35 var(--serif);color:var(--white)}
+.founder-note small{color:var(--muted);font-size:12px}
+@media(max-width:900px){.founder-profile{grid-template-columns:1fr}}
+@media(max-width:600px){.founder-copy,.founder-note{padding:25px}.founder-copy h3{font-size:31px}}
